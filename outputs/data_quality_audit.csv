@@ -1,0 +1,10 @@
+issue,rows_affected,fix
+Inconsistent city spellings,102359,Standardized to four canonical city names
+Mixed UTC and IST timestamps,102224,Converted UTC records to IST
+Exact duplicates,1133,Removed duplicate transactions
+Disguised duplicates,2569,Normalized city and timestamps before deduplication
+Test records,900,Excluded unique test transactions
+Cancelled transactions,8661,Separated from delivered orders
+Negative refund records,10005,Linked refund amount to parent order
+Missing promotion codes,259991,Preserved NULL and added promotion indicator
+Invalid customer references in raw data,917,Resolved by excluding test transactions

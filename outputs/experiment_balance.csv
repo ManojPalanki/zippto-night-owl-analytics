@@ -1,0 +1,4 @@
+check,statistic_or_difference,p_value,interpretation
+Sample ratio mismatch (assumed 50:50),0.9146666666666666,0.33887923920748797,No evidence of mismatch
+City assignment balance,2.4061572696258606,0.4924894781041237,No evidence of imbalance
+Pre-launch day orders / user,-0.006548872778626258,0.8256813902954211,No evidence of imbalance

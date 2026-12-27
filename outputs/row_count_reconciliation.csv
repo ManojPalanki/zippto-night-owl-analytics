@@ -1,0 +1,9 @@
+stage,remaining_rows,rows_removed
+Raw records,340249,0
+After city standardization,340249,0
+After timestamp conversion,340249,0
+After duplicate removal,336547,3702
+After test removal,335647,900
+After excluding cancelled records,326986,8661
+After separating refund records,316981,10005
+Final delivered orders after refund linkage,316981,0

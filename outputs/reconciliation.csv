@@ -1,0 +1,10 @@
+check,expected,actual,difference,status
+Unique delivered grain,316981.0,316981.0,0.0,PASS
+Store-nights,896.0,896.0,0.0,PASS
+Fixed costs,2060800.0,2060800.0,0.0,PASS
+Night orders across store schedule,29343.0,29343.0,0.0,PASS
+Night variable contribution,1429286.5704,1429286.5704,0.0,PASS
+Net GMV,95121024.41,95121024.41,0.0,PASS
+Band contribution,13398800.3296,13398800.329599999,-1.862645149230957e-09,PASS
+City contribution,13398800.329599999,13398800.329599999,0.0,PASS
+Experiment assigned users,42000.0,42000.0,0.0,PASS

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+*.log
+.DS_Store
+# Original and intermediate row files are private by default.
+data/raw/*.csv
+data/processed/*.csv
+*.db
+*.bak
+*.mdf
+*.ldf
